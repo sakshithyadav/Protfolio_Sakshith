@@ -1,5 +1,7 @@
 # Sakshith Gangi — AI Developer Portfolio
 
+> 🚀 **Live Demo:** [protfolio-sakshith.vercel.app](https://protfolio-sakshith.vercel.app)
+
 An interactive personal portfolio for **Sakshith Gangi** (AI Developer & Generative AI Engineer), built with a static HTML/CSS/JS shell and **11 modular micro-widgets** powered by React 19, Vite 6, Tailwind CSS v4, and Framer Motion.
 
 ---
