@@ -1,0 +1,22 @@
+{
+  "name": "chess-puzzle-widget",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "chess.js": "^1.4.0",
+    "react": "^19.2.6",
+    "react-chessboard": "^5.10.0",
+    "react-dom": "^19.2.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.0",
+    "@vitejs/plugin-react": "^4.5.2",
+    "tailwindcss": "^4.3.0",
+    "vite": "^6.3.5"
+  }
+}

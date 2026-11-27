@@ -1,0 +1,17 @@
+/* Tailwind v4 WITHOUT preflight — preflight would reset the vanilla site's own styles.
+   Theme tokens + utilities only, exactly what the widget needs. */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@theme {
+  --color-brand-accent: #c29f74;
+  --color-brand-dark: #1d130c;
+  --color-brand-medium: #4e3621;
+  --color-brand-light: #f3eee3;
+  --color-brand-hover: #d9b88f;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-script: "Caveat", ui-serif, cursive;
+}

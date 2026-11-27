@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sakshith Gangi — AI Developer &amp; Generative AI Engineer</title>
+    <meta name="description" content="AI Developer and Generative AI Engineer building RAG, agentic AI and Python backends." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/assets/css/style.css" />
+    <script type="importmap">{ "imports": { "three": "/vendor/three.module.js" } }</script>
+    <!-- Widget fonts (Caveat used by the chess puzzle) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@300..900&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet" />
+    <!-- Chess puzzle widget (React + react-chessboard, built from /chess-widget) -->
+    <link rel="stylesheet" href="/assets/chess-puzzle/chess-puzzle.css" />
+    <!-- Vintage motto fonts for the LeetCode section -->
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Alfa+Slab+One&family=Rye&display=swap" rel="stylesheet" />
+    <!-- LeetCode live stats widget (React + Framer Motion, built from /leetcode-widget) -->
+    <link rel="stylesheet" href="/assets/leetcode/leetcode.css" />
+    <!-- Scratch-off card widget (React, built from /scratchcard-widget) -->
+    <link rel="stylesheet" href="/assets/scratchcard/scratchcard.css" />
+    <!-- Projects widget (React + Framer Motion, built from /projects-widget) -->
+    <link rel="stylesheet" href="/assets/projects/projects.css" />
+    <!-- Experience scroll-linked timeline widget (React + Framer Motion, built from /experience-widget) -->
+    <link rel="stylesheet" href="/assets/experience/experience.css" />
+    <!-- StickyNote seam widgets (vanilla bundle, built from /stickynote-widget) -->
+    <link rel="stylesheet" href="/assets/stickynote/stickynote.css" />
+    <!-- Certifications widget (React + Framer Motion, built from /certifications-widget) -->
+    <link rel="stylesheet" href="/assets/certifications/certifications.css" />
+    <!-- Space/Instagram Reels widget (React + Framer Motion, built from /space-widget) -->
+    <link rel="stylesheet" href="/assets/space/space.css" />
+    <!-- Contact widget (React + Framer Motion, built from /contact-widget) -->
+    <link rel="stylesheet" href="/assets/contact/contact.css" />
+    <!-- Footer widget (React, built from /footer-widget) -->
+    <link rel="stylesheet" href="/assets/footer/footer.css" />
+    <!-- Signature preloader (React + Framer Motion, built from /preloader-widget) -->
+    <link rel="stylesheet" href="/assets/preloader/preloader.css" />
+    <script type="module" src="/assets/preloader/preloader.js"></script>
+    <!-- TODO(Sakshith): canonical + og/twitter meta once the personal domain and OG card exist -->
+  </head>
+  <body>
+    <div id="preloader-gate" class="preloader-gate" aria-hidden="true"></div>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+
+    <header class="nav" id="nav">
+      <div class="container nav-inner">
+        <a href="#home" class="nav-brand">Sakshith<span class="dot">.</span></a>
+        <nav class="nav-links" aria-label="Primary">
+          <a class="nav-link" href="#home">Home</a>
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#experience">Experience</a>
+          <a class="nav-link" href="#projects">Projects</a>
+          <a class="nav-link" href="#skills">Skills</a>
+          <a class="nav-link" href="#certifications">Certifications</a>
+            <a class="nav-link" href="#space">Beyond</a>
+          
+          <a class="nav-link" href="#offtheclock">Off the Clock</a>
+          <a class="nav-link" href="#contact">Contact</a>
+        </nav>
+        <a class="nav-cta" href="#contact">Hire Me</a>
+        <button class="burger" id="burger" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+            <path class="i-open" d="M4 6h16M4 12h16M4 18h16" />
+            <path class="i-close" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="nav-menu">
+        <div class="container nav-menu-inner">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#certifications">Certifications</a>
+            <a href="#space">Beyond</a>
+            
+          <a href="#offtheclock">Off the Clock</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ================= SCENE 1 · HERO (#home) ================= -->
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow" data-reveal>
+              <span class="eyebrow-line"></span>
+              <span class="eyebrow-text">Sakshith Gangi · AI Developer</span>
+            </div>
+            <h1 class="hero-title" data-reveal style="--d:100ms">
+              I build things that work —<br />and things that
+              <span class="think">think.<svg class="think-underline" viewBox="0 0 160 14" preserveAspectRatio="none" aria-hidden="true"><path d="M2 9C35 4 110 3 158 7" stroke="currentColor" stroke-width="4" stroke-linecap="round" fill="none" /></svg></span>
+            </h1>
+            <p class="hero-sub" data-reveal style="--d:200ms">
+              AI Developer — I build retrieval-augmented, agentic and LLM-powered
+              applications with Python, LangGraph and FastAPI.
+            </p>
+            <div class="hero-ctas" data-reveal style="--d:300ms">
+              <a class="btn btn-solid" href="#projects">View My Work</a>
+              <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+            </div>
+            <div class="hero-social" data-reveal style="--d:400ms">
+              <span class="follow">Follow</span>
+              <span class="vline"></span>
+              <a class="social" href="https://github.com/sakshithyadav" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.02 11.02 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z" /></svg>
+              </a>
+              <a class="social" href="https://www.linkedin.com/in/sakshith-gangi-699815258/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z" /></svg>
+              </a>
+              <a class="social" href="mailto:sakshithyadav10@gmail.com" aria-label="Email">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path stroke-linecap="round" stroke-linejoin="round" d="m3.5 7 8.5 6 8.5-6" /></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual" data-reveal style="--d:350ms">
+            <svg class="hero-path" viewBox="0 0 500 580" preserveAspectRatio="none" aria-hidden="true">
+              <path class="hero-path-line" d="M110 480 C 30 390, 80 300, 200 300 S 430 250, 440 130" stroke="#9c8264" stroke-width="2" stroke-dasharray="6 8" fill="none" />
+            </svg>
+            <div class="portrait" role="img" aria-label="Sakshith Gangi portrait">
+              <img src="/assets/graduate_pic.jpeg" alt="Sakshith Gangi" loading="eager" /></div>
+            <div class="hero-note" aria-hidden="true">
+              <span class="note-dot"></span>
+              <p>yuppp that's me</p>
+              <svg class="note-arrow" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M23 4 C 15 8, 8 13, 4 23 M4 23 l 1 -6 M4 23 l 6 1" /></svg>
+            </div>
+      </section>
+
+      <!-- ================= SCENE 2 · ABOUT (#about) ================= -->
+      <section class="about" id="about">
+        <div class="container">
+          <div class="about-grid">
+            <div class="collage">
+              <div class="collage-box">
+                <figure class="polaroid p1" data-reveal>
+                  <img src="/assets/about/photo-4.jpg" alt="Sakshith candid moment" class="polaroid-img" />
+                  <figcaption class="polaroid-cap">Focus. Build. Learn.</figcaption>
+                </figure>
+                <figure class="polaroid p2" data-reveal style="--d:150ms">
+                  <img src="/assets/about/photo-1.jpg" alt="Sakshith working" class="polaroid-img" />
+                  <figcaption class="polaroid-cap">Ship. Debug. Repeat.</figcaption>
+                </figure>
+                <figure class="polaroid p3" data-reveal style="--d:300ms">
+                  <img src="/assets/about/profile-main.png" alt="Sakshith Gangi" class="polaroid-img" />
+                  <figcaption class="polaroid-cap">Stay curious.</figcaption>
+                </figure>
+              </div>
+            </div>
+            <div>
+              <div class="eyebrow" data-reveal>
+                <span class="eyebrow-line"></span>
+                <span class="eyebrow-text accent">About Me</span>
+              </div>
+              <h2 class="about-title" data-reveal style="--d:100ms">Hi, I'm <span class="name">Sakshith</span>.</h2>
+              <p class="about-p" data-reveal style="--d:150ms">
+                I'm <strong>Sakshith Gangi</strong>, a Data Scientist and AI Engineer based in Hyderabad.
+                I work at the intersection of data science, machine learning, and generative AI —
+                transforming raw data into meaningful insights and building intelligent applications,
+                from predictive models and agentic systems to enterprise RAG solutions
+                and LLM-powered products.
+              </p>
+              <p class="about-script" data-reveal style="--d:200ms">always building, always learning.</p>
+              <div class="stats" data-reveal style="--d:250ms">
+                <div class="stat">
+                  <div class="stat-num"><span class="stat-num-v" data-counter="10">00</span><span class="stat-plus">+</span></div>
+                  <div class="stat-label">Projects Built</div>
+                </div>
+                <div class="stat">
+                  <div class="stat-num"><span class="stat-num-v" data-counter="2">00</span></div>
+                  <div class="stat-label">Hackathon Awards</div>
+                </div>
+                <div class="stat">
+                  <div class="stat-num"><span class="stat-num-v" data-counter="7">00</span><span class="stat-plus">+</span></div>
+                  <div class="stat-label">Certifications</div>
+                </div>
+              </div>
+              
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education Sticky Note (between About and Experience) -->
+      <div id="stickynote-education"></div>
+
+      <!-- ================= SCENE 3 · PRACTICAL EXPERIENCE (#experience) ================= -->
+      <div id="experience-root"></div>
+
+      <!-- ================= SCENE 4 · PROJECTS (#projects) ================= -->
+      <div id="projects-root"></div>
+
+      <!-- StickyNote between Projects and LeetCode (classic yellow) -->
+      <div id="stickynote-highlight"></div>
+
+      <!-- ================= SCENE 5 · LEETCODE (#leetcode) ================= -->
+      <div id="leetcode-root"></div>
+
+      <!-- ================= SCENE 6 · SKILLS (#skills) ================= -->
+      <section class="skills" id="skills">
+        <div class="container">
+          <div class="skills-head-row" data-reveal>
+            <div class="skills-head-text">
+              <div class="section-head">
+                <div class="pill">Technical Skills</div>
+                <h2 class="section-title">Technologies I Work With</h2>
+                <p class="section-sub">Full-stack expertise across modern development, AI, and cloud infrastructure.</p>
+              </div>
+            </div>
+            <div id="scratchcard-root"></div>
+          </div>
+          <div class="skills-grid" data-reveal style="--d:150ms">
+            <!-- 1. AI & Machine Learning -->
+            <article class="scard">
+              <h3 class="scard-title">AI & Machine Learning</h3>
+              <div class="scard-tags">
+                <span class="stag">Machine Learning</span><span class="stag">Deep Learning</span>
+                <span class="stag">Neural Networks</span><span class="stag">CNN, RNN</span>
+                <span class="stag">Scikit-learn</span><span class="stag">TensorFlow</span>
+                <span class="stag">PyTorch</span><span class="stag">XGBoost</span>
+                <span class="stag">SHAP</span>
+              </div>
+            </article>
+
+            <!-- 2. Data Science & Analytics -->
+            <article class="scard" style="--d:100ms">
+              <h3 class="scard-title">Data Science & Analytics</h3>
+              <div class="scard-tags">
+                <span class="stag">Data Analysis</span><span class="stag">Exploratory Data Analysis</span>
+                <span class="stag">Data Cleaning</span><span class="stag">Statistical Analysis</span>
+                <span class="stag">NumPy</span><span class="stag">Pandas</span>
+                <span class="stag">Matplotlib</span><span class="stag">Seaborn</span>
+                <span class="stag">Power BI</span><span class="stag">Microsoft Excel</span>
+                <span class="stag">Power Query</span><span class="stag">DAX</span>
+              </div>
+            </article>
+
+            <!-- 3. Agentic AI -->
+            <article class="scard" style="--d:200ms">
+              <h3 class="scard-title">Agentic AI</h3>
+              <div class="scard-tags">
+                <span class="stag">Generative AI</span><span class="stag">LLMs</span>
+                <span class="stag">RAG</span><span class="stag">Agentic AI</span>
+                <span class="stag">AI Agents</span><span class="stag">Prompt Engineering</span>
+                <span class="stag">LangChain</span><span class="stag">LangGraph</span>
+                <span class="stag">LlamaIndex</span><span class="stag">Vector Databases</span>
+                <span class="stag">Embeddings</span><span class="stag">MCP</span>
+                <span class="stag">Ollama</span><span class="stag">OpenAI API</span>
+                <span class="stag">Groq</span>
+              </div>
+            </article>
+
+            <!-- 4. Python & Backend Development -->
+            <article class="scard" style="--d:300ms">
+              <h3 class="scard-title">Python & Backend Development</h3>
+              <div class="scard-tags">
+                <span class="stag">Python</span><span class="stag">FastAPI</span>
+                <span class="stag">Django</span><span class="stag">Node.js</span>
+                <span class="stag">Express.js</span><span class="stag">REST APIs</span>
+                <span class="stag">JWT Authentication</span><span class="stag">SQLAlchemy</span>
+                <span class="stag">Pydantic</span>
+              </div>
+            </article>
+
+            <!-- 5. Frontend Development -->
+            <article class="scard" style="--d:400ms">
+              <h3 class="scard-title">Frontend Development</h3>
+              <div class="scard-tags">
+                <span class="stag">HTML5</span><span class="stag">CSS3</span>
+                <span class="stag">JavaScript</span><span class="stag">TypeScript</span>
+                <span class="stag">React</span><span class="stag">Next.js</span>
+                <span class="stag">Tailwind CSS</span><span class="stag">Bootstrap</span>
+                <span class="stag">Responsive Design</span>
+              </div>
+            </article>
+
+            <!-- 6. Databases & Data Storage -->
+            <article class="scard" style="--d:500ms">
+              <h3 class="scard-title">Databases & Data Storage</h3>
+              <div class="scard-tags">
+                <span class="stag">MySQL</span><span class="stag">PostgreSQL</span>
+                <span class="stag">SQLite</span><span class="stag">MongoDB</span>
+                <span class="stag">Pinecone</span><span class="stag">ChromaDB</span>
+                <span class="stag">FAISS</span>
+              </div>
+            </article>
+
+            <!-- 7. Cloud, DevOps & Deployment -->
+            <article class="scard" style="--d:600ms">
+              <h3 class="scard-title">Cloud, DevOps & Deployment</h3>
+              <div class="scard-tags">
+                <span class="stag">AWS</span><span class="stag">Docker</span>
+                <span class="stag">Git</span><span class="stag">GitHub</span>
+                <span class="stag">GitHub Actions</span><span class="stag">CI/CD</span>
+                <span class="stag">Vercel</span><span class="stag">Render</span>
+              </div>
+            </article>
+
+            <!-- 8. AI Development Tools -->
+            <article class="scard" style="--d:700ms">
+              <h3 class="scard-title">AI Development Tools</h3>
+              <div class="scard-tags">
+                <span class="stag">Claude Code</span><span class="stag">Google Antigravity</span>
+                <span class="stag">OpenCode</span><span class="stag">GitHub Copilot</span>
+                <span class="stag">Cursor</span><span class="stag">VS Code</span>
+                <span class="stag">Jupyter Notebook</span><span class="stag">Google Colab</span>
+                <span class="stag">Kaggle</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= SCENE 7 · CERTIFICATIONS (#certifications) ================= -->
+      <div id="certifications-root"></div>
+
+      <!-- ================= SCENE 8 · SPACE / INSTAGRAM REELS (#space) ================= -->
+      <div id="space-root"></div>
+
+      <!-- ================= SCENE 10 · OFF THE CLOCK (#offtheclock) ================= -->
+      <section class="offtheclock" id="offtheclock">
+        <div class="container">
+          <div class="off-row" data-reveal style="--d:200ms">
+            <div class="off-heading">
+              <div class="off-brow">
+                <span class="off-label">OFF THE CLOCK</span>
+                <span class="off-underline"></span>
+              </div>
+              <h2 class="off-title"><span class="off-coding">When I'm not coding.</span></h2>
+              <p class="off-desc">Discipline off the keyboard is what keeps me sharp on it. Two things I'm weirdly serious about:</p>
+            </div>
+            <div class="off-widget">
+              <div id="chess-puzzle-root"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= SCENE 10 · CONTACT (#contact) ================= -->
+      <div id="contact-root"></div>
+
+      <!-- ================= SCENE 11 · FOOTER ================= -->
+      <div id="footer-root"></div>
+
+      <!-- KONAMI EASTER EGG -->
+      <div class="konami" id="konami" aria-hidden="true"></div>
+
+      <!-- COMMAND PALETTE (Ctrl/Cmd+K) -->
+      <div class="cmd" id="cmd" role="dialog" aria-modal="true" aria-label="Command palette">
+        <div class="cmd-backdrop" tabindex="-1"></div>
+        <div class="cmd-window">
+          <div class="cmd-header">
+            <kbd class="cmd-kbd">⌘</kbd><kbd class="cmd-kbd">K</kbd>
+            <input class="cmd-search" id="cmd-search" placeholder="Search sections & links&hellip;" autocomplete="off" spellcheck="false" />
+          </div>
+          <ul class="cmd-list" id="cmd-list" role="listbox"></ul>
+        </div>
+      </div>
+
+      <!-- MORE-SCENES -->
+    </main>
+
+    <script type="module" src="/assets/js/main.js"></script>
+    <script type="module" src="/assets/chess-puzzle/chess-puzzle.js"></script>
+    <script type="module" src="/assets/leetcode/leetcode.js"></script>
+    <script type="module" src="/assets/scratchcard/scratchcard.js"></script>
+    <script type="module" src="/assets/projects/projects.js"></script>
+    <script type="module" src="/assets/experience/experience.js"></script>
+    <script type="module" src="/assets/stickynote/stickynote.js"></script>
+    <script type="module" src="/assets/certifications/certifications.js"></script>
+    <script type="module" src="/assets/space/space.js"></script>
+    <script type="module" src="/assets/contact/contact.js"></script>
+    <script type="module" src="/assets/footer/footer.js"></script>
+  </body>
+</html>
+
+
+
+
+
+
